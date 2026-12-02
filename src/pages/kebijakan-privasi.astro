@@ -1,4 +1,5 @@
 ---
+import { withBase } from '../utils/url';
 import { ArrowLeft } from 'lucide-astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Navbar from '../components/Navbar.astro';
@@ -17,7 +18,7 @@ import { siteConfig } from '../config/site';
   <main id="main-content" class="py-12 sm:py-16">
     <div class="kb-container max-w-3xl space-y-8">
       <a
-        href="/"
+        href={withBase('/')}
         class="inline-flex items-center gap-2 text-sm font-medium text-accent-link hover:underline underline-offset-4"
       >
         <ArrowLeft class="h-4 w-4" aria-hidden="true" />

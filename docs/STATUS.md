@@ -30,7 +30,7 @@ Terakhir dicek: 2 Desember 2026, 23:05 WIB.
 - URL installer Windows v0.2.5
 - Endpoint waitlist (Apps Script / Supabase / Cloudflare D1)
 - Email kontak (`site.ts`: masih `TODO: ...`). Nama pengembang sudah diisi.
-- Domain produksi (`astro.config.mjs` → `site`)
+- Domain produksi: sementara GitHub Pages (https://nurhanifshiddiqagustian-ux.github.io/kasbook-landing/). Domain sendiri: set env `SITE_URL` + `BASE_PATH=/`
 - Screenshot Android (slot di ProductShowcase)
 - Testimoni/angka asli (PrivacySection, baris 89)
 

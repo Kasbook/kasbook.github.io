@@ -1,4 +1,5 @@
 ---
+import { withBase } from '../utils/url';
 import '@fontsource/playfair-display/600.css';
 import '@fontsource/playfair-display/700.css';
 import '@fontsource/plus-jakarta-sans/400.css';
@@ -37,16 +38,16 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://kasbook.
     <link rel="canonical" href={canonicalURL} />
 
     <!-- Icons -->
-    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <link rel="apple-touch-icon" href="/logo-512.png" />
+    <link rel="icon" type="image/svg+xml" href={withBase('/logo.svg')} />
+    <link rel="icon" type="image/png" href={withBase('/favicon.png')} />
+    <link rel="apple-touch-icon" href={withBase('/logo-512.png')} />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:title" content={defaultDict.meta.ogTitle} />
     <meta property="og:description" content={defaultDict.meta.ogDescription} />
-    <meta property="og:image" content={new URL('/logo-512.png', canonicalURL)} />
+    <meta property="og:image" content={new URL(withBase('/logo-512.png'), canonicalURL)} />
     <meta property="og:locale" content="id_ID" />
 
     <!-- Twitter / X -->

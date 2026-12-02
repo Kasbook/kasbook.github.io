@@ -1,4 +1,5 @@
 ---
+import { withBase } from '../utils/url';
 import { id as defaultDict, type LocaleDict } from '../i18n/id';
 import { siteConfig } from '../config/site';
 
@@ -15,8 +16,8 @@ const currentYear = new Date().getFullYear();
     <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-12">
       <!-- Brand -->
       <div class="lg:col-span-5 space-y-3">
-        <a href="/" class="inline-flex items-center gap-2.5 text-ink no-underline">
-          <img src="/logo.svg" alt="Logo Kasbook" class="h-7 w-7 rounded-lg" width="28" height="28" />
+        <a href={withBase('/')} class="inline-flex items-center gap-2.5 text-ink no-underline">
+          <img src={withBase('/logo.svg')} alt="Logo Kasbook" class="h-7 w-7 rounded-lg" width="28" height="28" />
           <span class="text-base font-semibold">{dict.brand.name}</span>
         </a>
         <p class="max-w-sm text-sm text-ink-secondary">
@@ -35,7 +36,7 @@ const currentYear = new Date().getFullYear();
         <ul class="space-y-2 text-sm">
           {dict.nav.links.map((item) => (
             <li>
-              <a href={item.href} class="text-ink-secondary hover:text-ink transition-colors">
+              <a href={withBase(item.href)} class="text-ink-secondary hover:text-ink transition-colors">
                 {item.label}
               </a>
             </li>
@@ -50,12 +51,12 @@ const currentYear = new Date().getFullYear();
         </h3>
         <ul class="space-y-2 text-sm">
           <li>
-            <a href="/kebijakan-privasi" class="text-accent-link hover:underline underline-offset-4">
+            <a href={withBase('/kebijakan-privasi')} class="text-accent-link hover:underline underline-offset-4">
               {dict.footer.privacyLinkLabel}
             </a>
           </li>
           <li>
-            <a href="/kredit" class="text-accent-link hover:underline underline-offset-4">
+            <a href={withBase('/kredit')} class="text-accent-link hover:underline underline-offset-4">
               {dict.footer.creditsLinkLabel}
             </a>
           </li>

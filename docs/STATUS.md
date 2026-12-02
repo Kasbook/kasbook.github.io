@@ -29,7 +29,7 @@ Terakhir dicek: 2 Desember 2026, 23:05 WIB.
 ## Masih placeholder (butuh keputusan pemilik)
 - URL installer Windows v0.2.5
 - Endpoint waitlist (Apps Script / Supabase / Cloudflare D1)
-- Email kontak dan nama pengembang (`site.ts`: masih `TODO: ...`)
+- Email kontak (`site.ts`: masih `TODO: ...`). Nama pengembang sudah diisi.
 - Domain produksi (`astro.config.mjs` → `site`)
 - Screenshot Android (slot di ProductShowcase)
 - Testimoni/angka asli (PrivacySection, baris 89)

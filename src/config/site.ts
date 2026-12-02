@@ -4,9 +4,9 @@ export const siteConfig = {
   windowsDownloadUrl: (import.meta.env.PUBLIC_WINDOWS_DOWNLOAD_URL as string | undefined) ?? '',
   // TODO: Isi endpoint waitlist (Google Apps Script / Supabase / Cloudflare D1)
   waitlistEndpoint: (import.meta.env.PUBLIC_WAITLIST_URL as string | undefined) ?? '',
-  // TODO: Isi email kontak resmi & nama pengembang
+  // TODO: Isi email kontak resmi
   contactEmail: 'TODO: halo@kasbook.app',
-  developerName: 'TODO: Tim Kasbook',
+  developerName: 'Nurhanif Shiddiq Agustian Ayubinata',
   // Analytics ramah privasi (opsional, cookie-less; hanya aktif jika diisi)
   umamiScriptUrl: (import.meta.env.PUBLIC_UMAMI_SCRIPT_URL as string | undefined) ?? '',
   umamiWebsiteId: (import.meta.env.PUBLIC_UMAMI_WEBSITE_ID as string | undefined) ?? '',

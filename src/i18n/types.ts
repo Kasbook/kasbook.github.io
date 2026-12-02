@@ -143,6 +143,8 @@ export interface LocaleDict {
     readonly navTitle: string;
     readonly legalTitle: string;
     readonly privacyLinkLabel: string;
+    readonly creditsLinkLabel: string;
+    readonly madeByPrefix: string;
     readonly disclaimer: string;
   };
   readonly privacyPage: {
@@ -152,5 +154,22 @@ export interface LocaleDict {
     readonly heading: string;
     readonly updated: string;
     readonly sections: ReadonlyArray<{ readonly title: string; readonly body: string }>;
+  };
+  readonly creditsPage: {
+    readonly title: string;
+    readonly description: string;
+    readonly heading: string;
+    readonly makerTitle: string;
+    readonly makerBody: string;
+    readonly assetsTitle: string;
+    readonly assetsIntro: string;
+    readonly assets: ReadonlyArray<{
+      readonly name: string;
+      readonly role: string;
+      readonly author: string;
+      readonly license: string;
+      readonly href: string;
+    }>;
+    readonly screenshotNote: string;
   };
 }

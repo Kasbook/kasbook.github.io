@@ -310,6 +310,8 @@ export const id = {
     navTitle: 'Navigasi',
     legalTitle: 'Informasi & Kontak',
     privacyLinkLabel: 'Kebijakan Privasi Website & Waitlist',
+    creditsLinkLabel: 'Kredit & Lisensi',
+    madeByPrefix: 'Dibuat oleh',
     disclaimer:
       'Catatan: Widget Pasar di dalam aplikasi hanya menyajikan informasi referensi, bukan saran atau rekomendasi investasi.',
   },
@@ -338,6 +340,23 @@ export const id = {
         body: 'Kamu dapat meminta penghapusan alamat emailmu dari daftar waitlist kapan saja dengan menghubungi kontak resmi kami di bawah ini.',
       },
     ],
+  },
+  creditsPage: {
+    title: 'Kredit & Lisensi — Kasbook',
+    description: 'Siapa yang membuat Kasbook dan daftar aset sumber terbuka yang dipakai di website ini.',
+    heading: 'Kredit & Lisensi',
+    makerTitle: 'Pembuat',
+    makerBody: 'Kasbook, baik aplikasinya maupun website ini, dirancang dan dikembangkan oleh',
+    assetsTitle: 'Aset sumber terbuka',
+    assetsIntro: 'Website ini memakai karya sumber terbuka berikut. Terima kasih kepada para pembuatnya.',
+    assets: [
+      { name: 'Playfair Display', role: 'Font judul', author: 'Claus Eggers Sørensen', license: 'SIL Open Font License 1.1', href: 'https://github.com/clauseggers/Playfair' },
+      { name: 'Plus Jakarta Sans', role: 'Font teks', author: 'Tokotype', license: 'SIL Open Font License 1.1', href: 'https://github.com/tokotype/PlusJakartaSans' },
+      { name: 'Lucide', role: 'Ikon', author: 'Lucide Contributors', license: 'ISC License', href: 'https://lucide.dev' },
+      { name: 'Astro', role: 'Framework website', author: 'The Astro Technology Company', license: 'MIT License', href: 'https://astro.build' },
+      { name: 'Tailwind CSS', role: 'Styling', author: 'Tailwind Labs', license: 'MIT License', href: 'https://tailwindcss.com' },
+    ],
+    screenshotNote: 'Seluruh tangkapan layar di halaman ini berasal dari aplikasi Kasbook sendiri.',
   },
 } as const;
 

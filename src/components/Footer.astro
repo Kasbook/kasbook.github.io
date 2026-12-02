@@ -54,6 +54,11 @@ const currentYear = new Date().getFullYear();
               {dict.footer.privacyLinkLabel}
             </a>
           </li>
+          <li>
+            <a href="/kredit" class="text-accent-link hover:underline underline-offset-4">
+              {dict.footer.creditsLinkLabel}
+            </a>
+          </li>
           <li class="text-ink-secondary">
             Kontak: <span class="font-mono text-xs text-ink">{siteConfig.contactEmail}</span>
           </li>
@@ -66,7 +71,11 @@ const currentYear = new Date().getFullYear();
 
     <div class="border-t border-subtle pt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between text-xs text-ink-muted">
       <p>&copy; {currentYear} {dict.brand.name}. {dict.footer.disclaimer}</p>
-      <p class="tabular-nums">{dict.brand.version}</p>
+      <p>
+        {dict.footer.madeByPrefix} <span class="text-ink-secondary">{siteConfig.developerName}</span>
+        <span aria-hidden="true"> · </span>
+        <span class="tabular-nums">{dict.brand.version}</span>
+      </p>
     </div>
   </div>
 </footer>

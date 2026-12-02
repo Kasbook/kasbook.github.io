@@ -1,4 +1,8 @@
 // TODO: Lengkapi terjemahan Bahasa Inggris saat versi EN diaktifkan
+import { siteConfig } from '../config/site';
+
+const V = `v${siteConfig.version}`;
+
 export const en = {
   lang: 'en',
   meta: {
@@ -7,11 +11,11 @@ export const en = {
       'Manage daily budgets, track bills & installments, and check your safe daily spending limit. Stored locally on your device—no mandatory account, no ads, free core features.',
     ogTitle: 'Kasbook — Calm, Local-First Personal Finance',
     ogDescription:
-      'Available on Windows v0.2.5. Free Android version coming soon—join the waitlist.',
+      `Available on Windows ${V}. Free Android version coming soon—join the waitlist.`,
   },
   brand: {
     name: 'Kasbook',
-    version: 'v0.2.5',
+    version: V,
   },
   nav: {
     links: [

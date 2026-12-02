@@ -1,3 +1,7 @@
+import { siteConfig } from '../config/site';
+
+const V = `v${siteConfig.version}`;
+
 export const id = {
   lang: 'id',
   meta: {
@@ -6,11 +10,11 @@ export const id = {
       'Atur anggaran harian, pantau tagihan & cicilan, dan cek sisa aman dibelanjakan tanpa drama akhir bulan. Data tersimpan lokal di perangkatmu, tanpa akun wajib & tanpa iklan.',
     ogTitle: 'Kasbook — Uangmu Rapi, Tanpa Drama Akhir Bulan',
     ogDescription:
-      'Aplikasi keuangan pribadi dengan data tersimpan lokal di perangkat. Tersedia untuk Windows v0.2.5, versi Android gratis segera hadir.',
+      `Aplikasi keuangan pribadi dengan data tersimpan lokal di perangkat. Tersedia untuk Windows ${V}, versi Android gratis segera hadir.`,
   },
   brand: {
     name: 'Kasbook',
-    version: 'v0.2.5',
+    version: V,
   },
   nav: {
     links: [
@@ -26,17 +30,17 @@ export const id = {
     langBadge: 'ID',
   },
   hero: {
-    badge: 'Versi Android sedang disiapkan · Windows v0.2.5 sudah tersedia',
+    badge: `Versi Android sedang disiapkan · Windows ${V} sudah tersedia`,
     headline: 'Uangmu rapi, tanpa drama akhir bulan.',
     subheadline:
       'Catat pemasukan, pantau cicilan & tagihan rutin, dan cek sisa aman belanja harianmu. Semua tersimpan lokal di perangkatmu—gratis, tanpa iklan, tanpa akun wajib.',
     waitlistMicrocopy:
       'Kami hanya mengirim 1–2 email saat versi Android siap diuji atau dirilis. Tanpa spam.',
-    windowsCtaDesktop: 'Download untuk Windows (v0.2.5)',
+    windowsCtaDesktop: `Download untuk Windows (${V})`,
     windowsCtaMobilePrefix: 'Pakai laptop?',
-    windowsCtaMobileLink: 'Download versi Windows (v0.2.5)',
+    windowsCtaMobileLink: `Download versi Windows (${V})`,
     windowsPendingNote:
-      'TODO: Tautan installer Windows v0.2.5 belum diisi di src/config/site.ts.',
+      `Tautan unduhan Windows ${V} akan segera tersedia.`,
     frameTitle: 'Kasbook — Dasbor · Desember 2026',
     screenshotAlt:
       'Tampilan dasbor Kasbook desktop yang menampilkan kalender Desember 2026, grafik saldo, widget pasar, dan panel Saran Untukmu',
@@ -111,10 +115,10 @@ export const id = {
     ],
   },
   features: {
-    eyebrow: 'Fitur yang sudah berjalan di v0.2.5',
+    eyebrow: `Fitur yang sudah berjalan di ${V}`,
     title: 'Lengkap untuk merapikan uang, tetap ringan dibaca.',
     subtitle:
-      'Semua fitur di bawah ini sudah tersedia di aplikasi desktop Windows v0.2.5—bukan sekadar janji di atas kertas.',
+      `Semua fitur di bawah ini sudah tersedia di aplikasi desktop Windows ${V}—bukan sekadar janji di atas kertas.`,
     items: [
       {
         title: 'Sisa Aman Dibelanjakan & Arus Kas',
@@ -165,7 +169,7 @@ export const id = {
         caption:
           'Kalender harian, grafik saldo, tren bulanan, widget pasar (referensi), dan kartu Saran untukmu dalam satu layar terstruktur.',
         frameTitle: 'Kasbook — Dasbor · Desember 2026',
-        alt: 'Tangkapan layar dasbor Kasbook v0.2.5 menampilkan kalender Desember 2026, grafik candlestick, tren pemasukan dan pengeluaran, widget pasar, serta panel Saran Untukmu',
+        alt: `Tangkapan layar dasbor Kasbook ${V} menampilkan kalender Desember 2026, grafik candlestick, tren pemasukan dan pengeluaran, widget pasar, serta panel Saran Untukmu`,
       },
       {
         id: 'learn',
@@ -242,7 +246,7 @@ export const id = {
     eyebrow: 'Peta jalan produk',
     title: 'Sedang kami siapkan berikutnya.',
     subtitle:
-      'Kasbook saat ini aktif di Windows v0.2.5. Fitur di bawah ini adalah rencana pengembangan ke depan dan belum tersedia di versi sekarang.',
+      `Kasbook saat ini aktif di Windows ${V}. Fitur di bawah ini adalah rencana pengembangan ke depan dan belum tersedia di versi sekarang.`,
     items: [
       {
         badge: 'Roadmap · Fokus Utama',
@@ -293,7 +297,7 @@ export const id = {
       },
       {
         q: 'Bagaimana cara mencadangkan data sebelum fitur sinkronisasi tersedia?',
-        a: 'Di aplikasi desktop Windows v0.2.5, kamu bisa mengekspor data dan laporanmu kapan saja ke format XLSX atau PDF, serta membuat salinan file data lokal di komputermu.',
+        a: `Di aplikasi desktop Windows ${V}, kamu bisa mengekspor data dan laporanmu kapan saja ke format XLSX atau PDF, serta membuat salinan file data lokal di komputermu.`,
       },
     ],
   },
@@ -301,12 +305,12 @@ export const id = {
     eyebrow: 'Mulai lebih tenang bulan ini',
     title: 'Siap rapikan keuanganmu tanpa ribet?',
     subtitle:
-      'Daftar waitlist untuk mendapatkan kabar rilis versi Android gratis, atau langsung coba versi desktop Windows v0.2.5 sekarang.',
+      `Daftar waitlist untuk mendapatkan kabar rilis versi Android gratis, atau langsung coba versi desktop Windows ${V} sekarang.`,
     note: 'Gratis untuk fitur inti · Tanpa iklan · Data tersimpan lokal di perangkatmu',
   },
   footer: {
     tagline: 'Aplikasi keuangan pribadi dengan data tersimpan lokal di perangkatmu.',
-    versionLabel: 'Rilis desktop aktif: Windows v0.2.5',
+    versionLabel: `Rilis desktop aktif: Windows ${V}`,
     navTitle: 'Navigasi',
     legalTitle: 'Informasi & Kontak',
     privacyLinkLabel: 'Kebijakan Privasi Website & Waitlist',
@@ -325,7 +329,7 @@ export const id = {
     sections: [
       {
         title: '1. Data di dalam aplikasi Kasbook',
-        body: 'Aplikasi desktop Kasbook (v0.2.5) menyimpan seluruh catatan keuangan, buku kas, anggaran, tagihan, dan pengaturanmu secara lokal di perangkatmu sendiri. Kami tidak mengunggah, membaca, atau menyimpan database keuanganmu di server kami.',
+        body: `Aplikasi desktop Kasbook (${V}) menyimpan seluruh catatan keuangan, buku kas, anggaran, tagihan, dan pengaturanmu secara lokal di perangkatmu sendiri. Kami tidak mengunggah, membaca, atau menyimpan database keuanganmu di server kami.`,
       },
       {
         title: '2. Email yang kamu daftarkan di waitlist Android',

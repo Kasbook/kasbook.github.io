@@ -4,6 +4,7 @@ import { Smartphone } from 'lucide-astro';
 import tipsScreenshot from '../assets/tips.jpg';
 import learnScreenshot from '../assets/learn.jpg';
 import { id as defaultDict, type LocaleDict } from '../i18n/id';
+import { siteConfig } from '../config/site';
 
 interface Props {
   dict?: LocaleDict;
@@ -68,7 +69,7 @@ const [tabDashboard, tabLearn] = dict.showcase.tabs;
         >
           <div class="flex items-center justify-between border-b border-subtle bg-panel px-4 py-2.5">
             <span class="text-xs font-medium text-ink-secondary">{tabDashboard.frameTitle}</span>
-            <span class="text-[11px] text-ink-muted">Windows v0.2.5</span>
+            <span class="text-[11px] text-ink-muted">Windows v{siteConfig.version}</span>
           </div>
           <Picture
             src={tipsScreenshot}
@@ -94,7 +95,7 @@ const [tabDashboard, tabLearn] = dict.showcase.tabs;
         >
           <div class="flex items-center justify-between border-b border-subtle bg-panel px-4 py-2.5">
             <span class="text-xs font-medium text-ink-secondary">{tabLearn.frameTitle}</span>
-            <span class="text-[11px] text-ink-muted">Windows v0.2.5</span>
+            <span class="text-[11px] text-ink-muted">Windows v{siteConfig.version}</span>
           </div>
           <Picture
             src={learnScreenshot}

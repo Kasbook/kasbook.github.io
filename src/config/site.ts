@@ -8,8 +8,8 @@ export const siteConfig = {
     'https://github.com/nurhanifshiddiqagustian-ux/kasbook-releases/releases/latest/download/Kasbook-Setup.exe',
   // TODO: Isi endpoint waitlist (Google Apps Script / Supabase / Cloudflare D1)
   waitlistEndpoint: (import.meta.env.PUBLIC_WAITLIST_URL as string | undefined) ?? '',
-  // TODO: Isi email kontak resmi
-  contactEmail: 'TODO: halo@kasbook.app',
+  // Email kontak (tampil di footer & kebijakan privasi). Ganti bila nanti ada email di domain sendiri.
+  contactEmail: 'nurhanifshiddiqagustian@gmail.com',
   developerName: 'Nurhanif Shiddiq Agustian Ayubinata',
   // Analytics ramah privasi (opsional, cookie-less; hanya aktif jika diisi)
   umamiScriptUrl: (import.meta.env.PUBLIC_UMAMI_SCRIPT_URL as string | undefined) ?? '',

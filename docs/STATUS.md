@@ -19,7 +19,7 @@ Terakhir diperbarui: 3 Desember 2026, dini hari.
 - [ ] Tahap 5 (sisa):
   - [x] Link installer Windows v1.0.0 + catatan SmartScreen di bawah tombol (lihat "Rilis versi baru")
   - [ ] Endpoint waitlist asli (form masih "mode pratinjau")
-  - [ ] Email kontak resmi (`site.ts` masih `TODO: halo@kasbook.app`)
+  - [x] Email kontak: `nurhanifshiddiqagustian@gmail.com` (bisa diklik; ganti bila ada email di domain sendiri)
   - [ ] Script analytics (konfigurasi sudah ada, belum dipasang di BaseLayout)
   - [ ] `og-image` untuk preview link di WhatsApp/sosmed
   - [ ] Audit Lighthouse (target ≥ 90 di mobile) + cek navigasi keyboard
@@ -28,7 +28,6 @@ Terakhir diperbarui: 3 Desember 2026, dini hari.
 ## Keputusan yang masih terbuka
 1. **Nama produk.** `kasbook.com` sudah dipakai produk Indonesia sejenis ("KasBook AI — Catat Keuangan Semudah Chat", terdaftar Maret 2026). Sebelum beli domain: cek merek "kasbook" di https://pdki-indonesia.dgip.go.id (kelas 9 & 36), lalu putuskan tetap pakai "Kasbook" atau ganti nama sekarang, mumpung Android belum rilis.
 2. **Domain.** Hasil cek RDAP: kasbook.id, kasbook.app, kasbook.my.id, kasbookapp.com, dan getkasbook.com masih tersedia. Jangan beli sebelum poin 1 jelas. Jangan pilih kasbook.online (perpanjangan sekitar Rp626 ribu/tahun, reputasi .online kurang baik). Kalau domain sudah ada: isi Custom domain di GitHub Pages, lalu set `SITE_URL` + `BASE_PATH=/`.
-3. **Ejaan nama di kredit.** Website memakai "Nurhanif Shiddiq Agustian **Ayubinata**", sedangkan akun GitHub memakai "**Alayyubi**". Pastikan mana yang benar (`src/config/site.ts` → `developerName`).
 
 ## Rilis versi baru
 - Penomoran versi aplikasi di-reset: rilis publik pertama adalah **Windows v1.0.0** (3 Des 2026). Build lama 0.1.x–0.2.5 tidak pernah dirilis.

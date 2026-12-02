@@ -44,7 +44,7 @@ import { siteConfig } from '../config/site';
           <h2 class="text-base font-semibold text-ink">5. Kontak resmi</h2>
           <p class="text-sm text-ink-secondary">
             Untuk pertanyaan atau permintaan penghapusan email dari waitlist, hubungi:{' '}
-            <span class="font-mono text-xs text-ink">{siteConfig.contactEmail}</span> ({siteConfig.developerName}).
+            <a href={`mailto:${siteConfig.contactEmail}`} class="font-mono text-xs text-ink underline-offset-4 hover:underline">{siteConfig.contactEmail}</a> ({siteConfig.developerName}).
           </p>
         </section>
       </div>

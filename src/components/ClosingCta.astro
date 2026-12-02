@@ -33,10 +33,13 @@ const hasWindowsUrl = Boolean(siteConfig.windowsDownloadUrl);
 
       <div class="flex flex-col items-center justify-center gap-3 pt-1 sm:flex-row">
         {hasWindowsUrl ? (
-          <a href={siteConfig.windowsDownloadUrl} class="kb-btn-secondary text-sm">
-            <Download class="h-4 w-4" aria-hidden="true" />
-            {dict.hero.windowsCtaDesktop}
-          </a>
+          <div class="space-y-2">
+            <a href={siteConfig.windowsDownloadUrl} class="kb-btn-secondary text-sm">
+              <Download class="h-4 w-4" aria-hidden="true" />
+              {dict.hero.windowsCtaDesktop}
+            </a>
+            <p class="text-xs text-ink-muted">{dict.hero.windowsInstallNote}</p>
+          </div>
         ) : (
           <div class="space-y-2">
             <button type="button" data-closing-windows-btn class="kb-btn-secondary text-sm">

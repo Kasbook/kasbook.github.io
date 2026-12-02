@@ -27,6 +27,7 @@ export interface LocaleDict {
     readonly windowsCtaMobilePrefix: string;
     readonly windowsCtaMobileLink: string;
     readonly windowsPendingNote: string;
+    readonly windowsInstallNote: string;
     readonly frameTitle: string;
     readonly screenshotAlt: string;
     readonly androidBadgeTitle: string;

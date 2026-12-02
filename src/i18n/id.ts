@@ -41,6 +41,8 @@ export const id = {
     windowsCtaMobileLink: `Download versi Windows (${V})`,
     windowsPendingNote:
       `Tautan unduhan Windows ${V} akan segera tersedia.`,
+    windowsInstallNote:
+      'Jika muncul “Windows melindungi PC Anda”, klik Info selengkapnya lalu Tetap jalankan.',
     frameTitle: 'Kasbook — Dasbor · Desember 2026',
     screenshotAlt:
       'Tampilan dasbor Kasbook desktop yang menampilkan kalender Desember 2026, grafik saldo, widget pasar, dan panel Saran Untukmu',

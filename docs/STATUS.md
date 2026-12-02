@@ -1,6 +1,6 @@
 # Status Landing Page Kasbook
 
-Terakhir diperbarui: 2 Desember 2026, malam.
+Terakhir diperbarui: 3 Desember 2026, dini hari.
 
 ## Ringkasan
 - **Website sudah online:** https://nurhanifshiddiqagustian-ux.github.io/kasbook-landing/
@@ -17,7 +17,7 @@ Terakhir diperbarui: 2 Desember 2026, malam.
 - [x] Git + GitHub + deploy otomatis ke GitHub Pages (base path `/kasbook-landing`, lewat helper `src/utils/url.ts`)
 - [x] Kredit pembuat di footer + halaman `/kredit` (atribusi font, ikon, framework)
 - [ ] Tahap 5 (sisa):
-  - [ ] Link installer Windows (lihat "Langkah berikutnya")
+  - [x] Link installer Windows v1.0.0 + catatan SmartScreen di bawah tombol (lihat "Rilis versi baru")
   - [ ] Endpoint waitlist asli (form masih "mode pratinjau")
   - [ ] Email kontak resmi (`site.ts` masih `TODO: halo@kasbook.app`)
   - [ ] Script analytics (konfigurasi sudah ada, belum dipasang di BaseLayout)
@@ -30,12 +30,14 @@ Terakhir diperbarui: 2 Desember 2026, malam.
 2. **Domain.** Hasil cek RDAP: kasbook.id, kasbook.app, kasbook.my.id, kasbookapp.com, dan getkasbook.com masih tersedia. Jangan beli sebelum poin 1 jelas. Jangan pilih kasbook.online (perpanjangan sekitar Rp626 ribu/tahun, reputasi .online kurang baik). Kalau domain sudah ada: isi Custom domain di GitHub Pages, lalu set `SITE_URL` + `BASE_PATH=/`.
 3. **Ejaan nama di kredit.** Website memakai "Nurhanif Shiddiq Agustian **Ayubinata**", sedangkan akun GitHub memakai "**Alayyubi**". Pastikan mana yang benar (`src/config/site.ts` → `developerName`).
 
-## Langkah berikutnya: link download Windows
-1. Buat repo **publik** `kasbook-releases` (dengan README).
-2. Releases → Draft a new release → tag `v0.2.5` → upload `.exe` → Publish.
-3. Salin link file `.exe` dan pasang di website (bisa lewat `site.ts`, atau di variabel `PUBLIC_WINDOWS_DOWNLOAD_URL` pada Settings → Secrets and variables → Actions → Variables).
-4. Opsional: tambahkan catatan soal peringatan Windows SmartScreen (installer belum ditandatangani).
-5. Sementara link belum ada, tulisan oranye "TODO: Tautan installer…" **terlihat oleh pengunjung**. Sebaiknya diganti dengan teks yang lebih rapi.
+## Rilis versi baru
+- Penomoran versi aplikasi di-reset: rilis publik pertama adalah **Windows v1.0.0** (3 Des 2026). Build lama 0.1.x–0.2.5 tidak pernah dirilis.
+- Installer ada di GitHub Releases repo publik `kasbook-releases`; kode aplikasi ada di repo private `kasbook`.
+- Tombol download memakai link tetap: `https://github.com/nurhanifshiddiqagustian-ux/kasbook-releases/releases/latest/download/Kasbook-Setup.exe` (bawaan di `site.ts`).
+- Setiap rilis baru:
+  1. Di `kasbook-releases`: Release baru dengan tag `vX.Y.Z`, upload berkas bernama persis `Kasbook-Setup.exe`.
+  2. Di website: ubah `version` di `src/config/site.ts`. Semua teks versi di situs ikut berubah. Link tidak perlu diganti.
+- Installer belum ditandatangani (code signing berbayar). Di bawah tombol download ada catatan cara melewati peringatan SmartScreen. Opsi gratis bertanda tangan nanti: Microsoft Store (tunggu keputusan nama).
 
 ## Preview lokal
 `npx astro dev --host`, lalu buka `http://localhost:4321/kasbook-landing/` (dari HP: pakai IP komputer, port sama).

@@ -1,0 +1,72 @@
+---
+import { id as defaultDict, type LocaleDict } from '../i18n/id';
+import { siteConfig } from '../config/site';
+
+interface Props {
+  dict?: LocaleDict;
+}
+
+const { dict = defaultDict } = Astro.props;
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="border-t border-subtle bg-canvas py-12">
+  <div class="kb-container space-y-8">
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-12">
+      <!-- Brand -->
+      <div class="lg:col-span-5 space-y-3">
+        <a href="/" class="inline-flex items-center gap-2.5 text-ink no-underline">
+          <img src="/logo.svg" alt="Logo Kasbook" class="h-7 w-7 rounded-lg" width="28" height="28" />
+          <span class="text-base font-semibold">{dict.brand.name}</span>
+        </a>
+        <p class="max-w-sm text-sm text-ink-secondary">
+          {dict.footer.tagline}
+        </p>
+        <p class="text-xs text-ink-muted tabular-nums">
+          {dict.footer.versionLabel}
+        </p>
+      </div>
+
+      <!-- Nav -->
+      <div class="lg:col-span-3 space-y-3">
+        <h3 class="text-xs font-semibold uppercase tracking-wider text-ink-secondary">
+          {dict.footer.navTitle}
+        </h3>
+        <ul class="space-y-2 text-sm">
+          {dict.nav.links.map((item) => (
+            <li>
+              <a href={item.href} class="text-ink-secondary hover:text-ink transition-colors">
+                {item.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <!-- Legal & Contact -->
+      <div class="lg:col-span-4 space-y-3">
+        <h3 class="text-xs font-semibold uppercase tracking-wider text-ink-secondary">
+          {dict.footer.legalTitle}
+        </h3>
+        <ul class="space-y-2 text-sm">
+          <li>
+            <a href="/kebijakan-privasi" class="text-accent-link hover:underline underline-offset-4">
+              {dict.footer.privacyLinkLabel}
+            </a>
+          </li>
+          <li class="text-ink-secondary">
+            Kontak: <span class="font-mono text-xs text-ink">{siteConfig.contactEmail}</span>
+          </li>
+          <li class="text-ink-secondary">
+            Pengembang: <span class="text-ink">{siteConfig.developerName}</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-subtle pt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between text-xs text-ink-muted">
+      <p>&copy; {currentYear} {dict.brand.name}. {dict.footer.disclaimer}</p>
+      <p class="tabular-nums">{dict.brand.version}</p>
+    </div>
+  </div>
+</footer>

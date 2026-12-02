@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" aria-label="Kasbook">
+  <rect width="128" height="128" rx="28" fill="#F59E0B" />
+  <g transform="rotate(-8 64 28)">
+    <rect x="44" y="8" width="32" height="36" rx="4" fill="#10B981" />
+    <rect x="49" y="13" width="22" height="24" rx="2" stroke="#ECFDF5" stroke-width="2" />
+    <circle cx="60" cy="24" r="6" stroke="#ECFDF5" stroke-width="2" />
+  </g>
+  <rect x="34" y="34" width="64" height="76" rx="8" fill="#FFFBEB" />
+  <rect x="28" y="30" width="64" height="76" rx="8" fill="#5B3618" />
+  <rect x="28" y="30" width="14" height="76" rx="5" fill="#42250E" />
+  <rect x="50" y="48" width="32" height="12" rx="3" fill="#F59E0B" />
+  <rect x="50" y="68" width="30" height="4" rx="2" fill="#784B24" />
+  <rect x="50" y="77" width="22" height="4" rx="2" fill="#784B24" />
+</svg>

@@ -3,10 +3,10 @@ import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 
-// Default: GitHub Pages (https://nurhanifshiddiqagustian-ux.github.io/kasbook-landing/).
-// Kalau pindah ke domain sendiri, set SITE_URL=https://domainmu.com dan BASE_PATH=/
-const SITE_URL = process.env.SITE_URL ?? 'https://nurhanifshiddiqagustian-ux.github.io';
-const BASE_PATH = process.env.BASE_PATH ?? '/kasbook-landing';
+// Default: GitHub Pages organisasi kasbook (repo kasbook/kasbook.github.io → https://kasbook.github.io/).
+// Kalau pindah ke domain sendiri, set SITE_URL=https://domainmu.com (BASE_PATH tetap /).
+const SITE_URL = process.env.SITE_URL ?? 'https://kasbook.github.io';
+const BASE_PATH = process.env.BASE_PATH ?? '/';
 
 export default defineConfig({
   site: SITE_URL,
